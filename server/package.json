@@ -1,0 +1,16 @@
+{
+  "name": "lora-dataset-server",
+  "version": "1.0.0",
+  "description": "Backend API pour génération de captions via LLM Studio",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.2",
+    "archiver": "^6.0.1"
+  }
+}

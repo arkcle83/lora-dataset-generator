@@ -1,0 +1,24 @@
+{
+  "name": "lora-dataset-generator",
+  "version": "1.0.0",
+  "description": "Application de génération de datasets de captions pour LoRA avec LLM Studio",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client"
+  },
+  "keywords": [
+    "lora",
+    "dataset",
+    "caption",
+    "flux",
+    "qwen",
+    "llm-studio"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
